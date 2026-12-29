@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "deathshuffle",
+  "version": "1.0.0",
+  "name": "Death Shuffle",
+  "environment": "*",
+  "entrypoints": { "main": ["fi.deathshuffle.DeathShuffle"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
